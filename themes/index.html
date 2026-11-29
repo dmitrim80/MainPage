@@ -40,6 +40,12 @@
       transform: translateY(-2px);
       box-shadow: 0 16px 40px rgba(15,44,76,.15);
     }
+    #current-theme {scroll-margin-top: 6rem;}
+    #current-theme h3 {margin: .3rem 0 .6rem;}
+    #current-theme p {margin: 0 0 .7rem;}
+    .theme-date {color:#23564e;font-size:.875rem;}
+    .preview-aboard {display:flex;align-items:flex-end;min-height:220px;padding:1.3rem;color:white;background:linear-gradient(0deg,rgba(8,40,44,.86),transparent 75%),url('/sailing/tayana-37/boats/teki%20malo/1d4399aace5b47bfbb06dea746f939212b3cdde48da344ad99ff46406934e791.webp') center 65%/cover;}
+    .preview-aboard span {font:2.7rem/1 Georgia,serif;color:white;}
     .preview-horizon {
       height: 220px;
       background:
@@ -191,9 +197,9 @@
     <a class="monogram" href="../">DM</a>
     <nav class="nav">
       <a href="../">Home</a>
-      <a href="../#about">About</a>
+      <a href="../#boat">My boat</a>
       <a href="../#journal">Journal</a>
-      <a href="../#contact">Contact</a>
+      <a href="../#passages">Passages</a>
     </nav>
     <a class="connect-btn" href="../#contact">Let's Connect <span>→</span></a>
     <button class="menu-button" type="button" aria-label="Menu">
@@ -208,11 +214,20 @@
         <p class="lead">Themes listed newest first (oldest at the bottom). Click any theme name or preview to view the full-page design.</p>
 
         <div style="margin-top:32px;">
+          <section class="theme-entry" id="current-theme" aria-labelledby="aboard-title">
+            <div class="theme-number">06</div>
+            <div><p class="theme-date">Current · Since 29 November 2026</p>
+              <h3 id="aboard-title"><a href="aboard-teki-malo.html">Aboard Teki Malo</a></h3>
+              <p>The full-width photograph of my cutter in Río Dulce opens a sailing journal with entries from the first trip, a maintenance log, and plans for Belize.</p>
+              <p><a href="aboard-teki-malo.html">View full design</a> · <a href="/">Visit the homepage</a></p>
+            </div>
+            <a href="aboard-teki-malo.html" class="theme-preview preview-aboard" aria-label="Preview Aboard Teki Malo"><span>Teki Malo</span></a>
+          </section>
           <!-- 05 Postcards Afloat -->
           <div class="theme-entry">
             <div class="theme-number">05</div>
             <div>
-              <span style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#97503b;">14–29 November 2026</span>
+              <span style="font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:#97503b;">Archived · 14–29 November 2026</span>
               <h3 style="font-size:18px;margin:6px 0 8px;color:var(--navy);"><a href="postcards-afloat.html" style="color:inherit;">Postcards Afloat</a></h3>
               <p style="color:var(--muted);font-size:14px;line-height:1.55;">A personal travel scrapbook: warm paper, terracotta accents, elegant serif headlines, layered printed photographs, a sea-mail stamp, and colorful notebook entries. Sailing, the complete Tayana collection, and galley notes stay close at hand.</p>
               <p style="margin-top:12px;font-size:13px;"><a href="postcards-afloat.html" style="border-bottom:1px solid #a74d35;padding-bottom:2px;">View full page →</a></p>
@@ -305,7 +320,7 @@
         <p style="margin-top:16px;"><a href="../" style="font-size:13px;border-bottom:1px solid var(--gold);padding-bottom:2px;">← Back to home</a></p>
       </div>
     </section>
-  <section class="section" id="current-theme"><div class="container"><p class="eyebrow">Current theme · 29 November 2026</p><h2>Aboard Teki Malo</h2><p class="lead">A deep green sailing log with a portrait of my cutter, journal entries from the journey, and upcoming passages.</p><p><a href="aboard-teki-malo.html">Explore the full design</a> · <a href="/">Visit the homepage</a></p></div></section></main>
+  </main>
   <footer>
     <p class="footer-tag">Curious mind. Disciplined approach. Meaningful pursuits.</p>
     <p>© <span id="year"></span> Dmitri Morozov</p>
