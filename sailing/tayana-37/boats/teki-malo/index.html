@@ -57,12 +57,37 @@
       }
       .teki-footer a, .teki-footer .teki-footer__top { justify-self: center; }
     }
+    .teki-hero .boat-hero__inner{width:100%;max-width:none}
+    .teki-hero__layout{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);column-gap:clamp(24px,5vw,64px);row-gap:28px;align-items:center}
+    .teki-hero__copy{min-width:0;align-self:end;grid-area:1/1}
+    .teki-hero__layout .boat-details{grid-area:2/1;margin-top:0;align-self:start}
+    .teki-hero__photo{grid-area:1/2/span 2;margin:0;width:100%;max-width:500px;justify-self:end}
+    .teki-hero__photo img{display:block;box-sizing:border-box;width:100%;height:auto;border:1px solid rgba(94,207,196,.24);border-radius:8px}
+    @media(max-width:760px){
+      .teki-hero__layout{grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px}
+      .teki-hero__copy{align-self:center}
+      .teki-hero h1{font-size:clamp(30px,8vw,56px);margin-bottom:9px}
+      .teki-hero .boat-location{font-size:clamp(12px,3.3vw,17px)}
+      .teki-hero__photo{grid-area:1/2}
+      .teki-hero__layout .boat-details{grid-area:2/1/span 1/span 2}
+    }
   </style>
 </head>
 <body class="sailing-page boat-page">
   <header class="site-header" id="top"><a class="monogram" href="../../../../" aria-label="Dmitri Morozov, home">DM<span>.</span></a><nav class="nav" aria-label="Primary"><a href="../../../../">Home</a><a href="../../../">Sailing</a><a href="../../">Tayana 37</a><a href="maintenance/">Maintenance log</a><a href="#photos">Photos</a></nav><a class="nav-cta" href="mailto:dmitri.m80@gmail.com">Connect <span>↗</span></a><button class="menu-button" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button></header>
   <main>
-    <section class="boat-hero" aria-labelledby="boat-title"><div class="boat-hero__inner"><nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../">Sailing</a><span>/</span><a href="../../">Tayana 37</a><span>/</span><span>Teki Malo</span></nav><p class="boat-kicker">1988 Tayana 37</p><h1 id="boat-title">Teki Malo</h1><p class="boat-location">Río Dulce, Guatemala</p><div class="boat-details" aria-label="Boat details"><div><small>Year</small><strong>1988</strong></div><div><small>Model</small><strong>Tayana 37</strong></div><div><small>Location</small><strong>Río Dulce, GT</strong></div></div></div></section>
+    <section class="boat-hero teki-hero" aria-labelledby="boat-title">
+      <div class="boat-hero__inner">
+        <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="../../../">Sailing</a><span>/</span><a href="../../">Tayana 37</a><span>/</span><span>Teki Malo</span></nav>
+        <div class="teki-hero__layout">
+          <div class="teki-hero__copy"><p class="boat-kicker">1988 Tayana 37</p><h1 id="boat-title">Teki Malo</h1><p class="boat-location">Río Dulce, Guatemala</p></div>
+          <figure class="teki-hero__photo">
+            <img src="/sailing/tayana-37/boats/teki%20malo/1d4399aace5b47bfbb06dea746f939212b3cdde48da344ad99ff46406934e791.webp" alt="Teki Malo moored at a palm-lined dock" width="2592" height="1944" fetchpriority="high" decoding="async">
+          </figure>
+          <div class="boat-details" aria-label="Boat details"><div><small>Year</small><strong>1988</strong></div><div><small>Model</small><strong>Tayana 37</strong></div><div><small>Location</small><strong>Río Dulce, GT</strong></div></div>
+        </div>
+      </div>
+    </section>
 
     <section class="teki-profile teki-update" id="name-meaning" aria-labelledby="teki-name">
       <h2 id="teki-name">The meaning of Teki Malo</h2>
